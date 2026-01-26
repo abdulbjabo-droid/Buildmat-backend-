@@ -12,11 +12,11 @@
 
 ### 🎯 Project Information
 - **Project Type:** Final Year Project
-- **Institution:** [Your University Name]
+- **Institution:** Baze university Abuja
 - **Department:** Computer Science
-- **Academic Year:** 2024/2025
-- **Student:** [Your Name] - [Your Matric Number]
-- **Supervisor:** [Supervisor Name]
+- **Academic Year:** 2025/2026
+- **Student:** Abdulrahman Bala Jabo - BU/21BIT/5586
+- **Supervisor:** Mr Gilbert
 
 ---
 
